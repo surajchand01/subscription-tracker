@@ -6,10 +6,10 @@ const aj = arcjet({
   rules: [
     shield({ mode: "LIVE" }),
 
-    // detectBot({
-    //   mode: "LIVE",
-    //   allow: ["CATEGORY:SEARCH_ENGINE", "CATEGORY:API_CLIENT"],
-    // }),
+    detectBot({
+      mode: "LIVE",
+      allow: ["CATEGORY:SEARCH_ENGINE", "CATEGORY:API_CLIENT"],
+    }),
     tokenBucket({
       mode: "LIVE",
       refillRate: 5, // Refill 5 tokens per interval
